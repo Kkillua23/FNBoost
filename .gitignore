@@ -1,0 +1,16 @@
+# build output
+bin/
+obj/
+dist/
+*.exe
+*.zip
+.vs/
+*.user
+
+# secrets and personal files — never commit
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+backup.tsv
